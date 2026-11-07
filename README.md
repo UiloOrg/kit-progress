@@ -6,7 +6,6 @@
 
 - 分类：反馈
 - 起始版本：0.1.0
-- 文档：[progress](../../../docs/components/progress.md)
 
 ## 安装
 
@@ -36,14 +35,14 @@ import { UProgress } from '@uilo/kit-progress';
 
 ### 属性
 
-| 属性         | 类型              | 默认值      | 说明             |
-| ------------ | ----------------- | ----------- | ---------------- |
-| `value?`     | `number`          | `0`         | 当前进度。       |
-| `max?`       | `number`          | `100`       | 最大值。         |
-| `size?`      | `ProgressSize`    | `'md'`      | 尺寸。           |
-| `variant?`   | `ProgressVariant` | `'primary'` | 语义颜色。       |
-| `showLabel?` | `boolean`         | `false`     | 是否显示百分比。 |
-| `label?`     | `string`          | `—`         | 可访问名称。     |
+| 属性 | 类型 | 默认值 | 说明 |
+| --- | --- | --- | --- |
+| `value?` | `number` | `0` | 当前进度。 |
+| `max?` | `number` | `100` | 最大值。 |
+| `size?` | `ProgressSize` | `'md'` | 尺寸。 |
+| `variant?` | `ProgressVariant` | `'primary'` | 语义颜色。 |
+| `showLabel?` | `boolean` | `false` | 是否显示百分比。 |
+| `label?` | `string` | `—` | 可访问名称。 |
 
 ## 示例
 

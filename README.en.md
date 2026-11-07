@@ -6,7 +6,6 @@ Shows task completion progress.
 
 - Category：Feedback
 - Since：0.1.0
-- Docs：[progress](../../../docs/en/components/progress.md)
 
 ## Install
 
@@ -36,14 +35,14 @@ import { UProgress } from '@uilo/kit-progress';
 
 ### Props
 
-| Prop         | Type              | Default     | Description                 |
-| ------------ | ----------------- | ----------- | --------------------------- |
-| `value?`     | `number`          | `0`         | Current value.              |
-| `max?`       | `number`          | `100`       | Maximum value.              |
-| `size?`      | `ProgressSize`    | `'md'`      | Size.                       |
-| `variant?`   | `ProgressVariant` | `'primary'` | Semantic color.             |
-| `showLabel?` | `boolean`         | `false`     | Whether to show percentage. |
-| `label?`     | `string`          | `—`         | Accessible name.            |
+| Prop | Type | Default | Description |
+| --- | --- | --- | --- |
+| `value?` | `number` | `0` | Current value. |
+| `max?` | `number` | `100` | Maximum value. |
+| `size?` | `ProgressSize` | `'md'` | Size. |
+| `variant?` | `ProgressVariant` | `'primary'` | Semantic color. |
+| `showLabel?` | `boolean` | `false` | Whether to show percentage. |
+| `label?` | `string` | `—` | Accessible name. |
 
 ## Examples
 
