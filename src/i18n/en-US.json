@@ -1,0 +1,11 @@
+{
+  "meta.title": "Progress",
+  "meta.description": "Shows task completion progress.",
+  "props.value": "Current value.",
+  "props.max": "Maximum value.",
+  "props.size": "Size.",
+  "props.variant": "Semantic color.",
+  "props.showLabel": "Whether to show percentage.",
+  "props.label": "Accessible name.",
+  "examples.BasicDemo": "Basic usage"
+}
