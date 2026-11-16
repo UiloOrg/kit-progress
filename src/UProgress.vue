@@ -27,7 +27,7 @@ const percent = computed(() => {
       :aria-valuenow="value"
       :aria-valuemin="0"
       :aria-valuemax="max"
-      :aria-label="label || undefined"
+      v-bind="label ? { 'aria-label': label } : {}"
     >
       <div
         class="u-progress__bar"
