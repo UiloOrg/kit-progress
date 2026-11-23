@@ -3,8 +3,6 @@ export const meta = {
   name: 'UProgress',
   category: 'feedback',
   since: '0.1.0',
-  i18n: {
-    'zh-CN': { title: '进度条', description: '展示任务完成进度。' },
-    'en-US': { title: 'Progress', description: 'Shows task completion progress.' },
-  },
+  title: '进度条',
+  description: '展示任务完成进度。',
 } as const;

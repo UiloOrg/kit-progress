@@ -7,5 +7,6 @@
   "props.variant": "Semantic color.",
   "props.showLabel": "Whether to show percentage.",
   "props.label": "Accessible name.",
-  "examples.BasicDemo": "Basic usage"
+  "examples.BasicDemo": "Basic usage",
+  "examples.FeaturesDemo": "Show value"
 }

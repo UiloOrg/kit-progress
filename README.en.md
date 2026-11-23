@@ -47,3 +47,4 @@ import { UProgress } from '@uilo/kit-progress';
 ## Examples
 
 - `BasicDemo.en-US.vue`: Basic usage
+- `FeaturesDemo.en-US.vue`: Size and variants
