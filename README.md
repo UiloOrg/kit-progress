@@ -1,22 +1,19 @@
 # UProgress 进度条
 
-> 自动生成，请修改 `src/*.types.ts` 的 TSDoc 或 `src/meta.ts` 后运行 `pnpm docs:gen`。
+简体中文 | [English](https://github.com/UiloOrg/kit-progress/blob/main/README.en.md)
+
+> 自动生成，请修改 `src/*.types.ts`（或组件 `<script>` 块）的 TSDoc 或 `src/meta.ts` 后运行 `pnpm docs:gen`。
 
 展示任务完成进度。
 
 - 分类：反馈
 - 起始版本：0.1.0
+- 仓库：[UiloOrg/kit-progress](https://github.com/UiloOrg/kit-progress)
 
 ## 安装
 
 ```bash
 pnpm add @uilo/kit-progress
-```
-
-按需引入样式：
-
-```ts
-import '@uilo/kit-progress/style.css';
 ```
 
 ## 使用
@@ -27,9 +24,14 @@ import { UProgress } from '@uilo/kit-progress';
 </script>
 
 <template>
-  <UProgress :value="60" show-label label="上传进度" />
+  <UProgress :value="60" label="上传进度" />
 </template>
 ```
+
+## 示例
+
+- `BasicDemo.vue`：基础用法
+- `FeaturesDemo.vue`：显示数值
 
 ## API
 
@@ -44,7 +46,20 @@ import { UProgress } from '@uilo/kit-progress';
 | `showLabel?` | `boolean`         | `false`     | 是否显示百分比。 |
 | `label?`     | `string`          | `—`         | 可访问名称。     |
 
-## 示例
+### 类型定义
 
-- `BasicDemo.vue`：基础用法
-- `FeaturesDemo.vue`：FeaturesDemo
+#### `ProgressSize`
+
+进度条尺寸。
+
+```ts
+'sm' | 'md' | 'lg';
+```
+
+#### `ProgressVariant`
+
+进度条语义。
+
+```ts
+'primary' | 'success' | 'warning' | 'danger';
+```
