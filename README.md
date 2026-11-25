@@ -1,22 +1,22 @@
-# UProgress 进度条
+# UProgress Progress
 
-简体中文 | [English](https://github.com/UiloOrg/kit-progress/blob/main/README.en.md)
+English | [简体中文](https://github.com/UiloOrg/kit-progress/blob/main/README.zh-CN.md)
 
-> 自动生成，请修改 `src/*.types.ts`（或组件 `<script>` 块）的 TSDoc 或 `src/meta.ts` 后运行 `pnpm docs:gen`。
+> Auto-generated. Edit TSDoc in `src/*.types.ts` (or the component `<script>` block) or `src/meta.ts`, then run `pnpm docs:gen`.
 
-展示任务完成进度。
+Shows task completion progress.
 
-- 分类：反馈
-- 起始版本：0.1.0
-- 仓库：[UiloOrg/kit-progress](https://github.com/UiloOrg/kit-progress)
+- Category：Feedback
+- Since：0.1.0
+- Repository：[UiloOrg/kit-progress](https://github.com/UiloOrg/kit-progress)
 
-## 安装
+## Install
 
 ```bash
 pnpm add @uilo/kit-progress
 ```
 
-## 使用
+## Usage
 
 ```vue
 <script setup lang="ts">
@@ -24,29 +24,29 @@ import { UProgress } from '@uilo/kit-progress';
 </script>
 
 <template>
-  <UProgress :value="60" label="上传进度" />
+  <UProgress :value="60" label="Upload progress" />
 </template>
 ```
 
-## 示例
+## Examples
 
-- `BasicDemo.vue`：基础用法
-- `FeaturesDemo.vue`：显示数值
+- `BasicDemo.en-US.vue`: Basic usage
+- `FeaturesDemo.en-US.vue`: Show value
 
 ## API
 
-### 属性
+### Props
 
-| 属性         | 类型              | 默认值      | 说明             |
-| ------------ | ----------------- | ----------- | ---------------- |
-| `value?`     | `number`          | `0`         | 当前进度。       |
-| `max?`       | `number`          | `100`       | 最大值。         |
-| `size?`      | `ProgressSize`    | `'md'`      | 尺寸。           |
-| `variant?`   | `ProgressVariant` | `'primary'` | 语义颜色。       |
-| `showLabel?` | `boolean`         | `false`     | 是否显示百分比。 |
-| `label?`     | `string`          | `—`         | 可访问名称。     |
+| Prop         | Type              | Default     | Description                 |
+| ------------ | ----------------- | ----------- | --------------------------- |
+| `value?`     | `number`          | `0`         | Current value.              |
+| `max?`       | `number`          | `100`       | Maximum value.              |
+| `size?`      | `ProgressSize`    | `'md'`      | Size.                       |
+| `variant?`   | `ProgressVariant` | `'primary'` | Semantic color.             |
+| `showLabel?` | `boolean`         | `false`     | Whether to show percentage. |
+| `label?`     | `string`          | `—`         | Accessible name.            |
 
-### 类型定义
+### Type definitions
 
 #### `ProgressSize`
 
