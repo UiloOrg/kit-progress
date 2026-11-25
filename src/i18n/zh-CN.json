@@ -1,3 +1,5 @@
 {
+  "meta.title": "进度条",
+  "meta.description": "展示任务完成进度。",
   "examples.FeaturesDemo": "显示数值"
 }
