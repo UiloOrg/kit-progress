@@ -9,6 +9,7 @@
 - 分类：反馈
 - 起始版本：0.1.0
 - 仓库：[UiloOrg/kit-progress](https://github.com/UiloOrg/kit-progress)
+- 文档：[uilo.dev/zh-CN/components/progress](https://uilo.dev/zh-CN/components/progress)
 
 ## 安装
 
@@ -17,6 +18,14 @@ pnpm add @uilo/kit-progress
 ```
 
 ## 使用
+
+```ts
+import { UProgress } from '@uilo/kit-progress';
+```
+
+## 示例
+
+### 基础用法
 
 ```vue
 <script setup lang="ts">
@@ -28,10 +37,17 @@ import { UProgress } from '@uilo/kit-progress';
 </template>
 ```
 
-## 示例
+### 显示数值
 
-- `BasicDemo.vue`：基础用法
-- `FeaturesDemo.vue`：显示数值
+```vue
+<script setup lang="ts">
+import { UProgress } from '@uilo/kit-progress';
+</script>
+
+<template>
+  <UProgress :value="30" :max="50" size="sm" variant="warning" show-label />
+</template>
+```
 
 ## API
 

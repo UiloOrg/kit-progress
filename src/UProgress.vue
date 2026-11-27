@@ -1,8 +1,14 @@
 <script lang="ts">
-/** 进度条尺寸。 */
+/**
+ * 进度条尺寸。
+ * @en Progress size.
+ */
 export type ProgressSize = 'sm' | 'md' | 'lg';
 
-/** 进度条语义。 */
+/**
+ * 进度条语义。
+ * @en Progress semantic.
+ */
 export type ProgressVariant = 'primary' | 'success' | 'warning' | 'danger';
 
 /** 进度条属性。 */

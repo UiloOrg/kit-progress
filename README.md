@@ -9,6 +9,7 @@ Shows task completion progress.
 - Category：Feedback
 - Since：0.1.0
 - Repository：[UiloOrg/kit-progress](https://github.com/UiloOrg/kit-progress)
+- Documentation：[uilo.dev/components/progress](https://uilo.dev/components/progress)
 
 ## Install
 
@@ -17,6 +18,14 @@ pnpm add @uilo/kit-progress
 ```
 
 ## Usage
+
+```ts
+import { UProgress } from '@uilo/kit-progress';
+```
+
+## Examples
+
+### Basic usage
 
 ```vue
 <script setup lang="ts">
@@ -28,10 +37,17 @@ import { UProgress } from '@uilo/kit-progress';
 </template>
 ```
 
-## Examples
+### Show value
 
-- `BasicDemo.en-US.vue`: Basic usage
-- `FeaturesDemo.en-US.vue`: Show value
+```vue
+<script setup lang="ts">
+import { UProgress } from '@uilo/kit-progress';
+</script>
+
+<template>
+  <UProgress :value="30" :max="50" size="sm" variant="warning" show-label />
+</template>
+```
 
 ## API
 
@@ -50,7 +66,7 @@ import { UProgress } from '@uilo/kit-progress';
 
 #### `ProgressSize`
 
-进度条尺寸。
+Progress size.
 
 ```ts
 'sm' | 'md' | 'lg';
@@ -58,7 +74,7 @@ import { UProgress } from '@uilo/kit-progress';
 
 #### `ProgressVariant`
 
-进度条语义。
+Progress semantic.
 
 ```ts
 'primary' | 'success' | 'warning' | 'danger';
