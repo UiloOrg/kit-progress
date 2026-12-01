@@ -1,11 +1,15 @@
 {
   "meta.title": "Progress",
-  "meta.description": "Shows task completion progress.",
+  "meta.description": "Shows task completion progress with determinate/indeterminate, stripes and formatted text.",
   "props.value": "Current value.",
   "props.max": "Maximum value.",
   "props.size": "Size.",
   "props.variant": "Semantic color.",
   "props.showLabel": "Whether to show percentage.",
+  "props.format": "Percentage text formatter.",
+  "props.indeterminate": "Whether the progress is indeterminate.",
+  "props.striped": "Whether to show stripes.",
+  "props.stripedFlow": "Whether stripes animate.",
   "props.label": "Accessible name.",
   "examples.BasicDemo": "Basic usage",
   "examples.FeaturesDemo": "Show value"

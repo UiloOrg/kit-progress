@@ -38,6 +38,29 @@ export interface Props {
    * @default false
    */
   showLabel?: boolean;
+  /**
+   * 百分比文本格式化。
+   * @en Percentage text formatter.
+   */
+  format?: (percent: number) => string;
+  /**
+   * 是否为不确定进度。
+   * @default false
+   * @en Whether the progress is indeterminate.
+   */
+  indeterminate?: boolean;
+  /**
+   * 是否显示条纹。
+   * @default false
+   * @en Whether to show stripes.
+   */
+  striped?: boolean;
+  /**
+   * 条纹是否流动。
+   * @default false
+   * @en Whether stripes animate.
+   */
+  stripedFlow?: boolean;
   /** 可访问名称。 */
   label?: string;
 }
@@ -52,33 +75,59 @@ const props = withDefaults(defineProps<Props>(), {
   max: 100,
   variant: 'primary',
   showLabel: false,
+  indeterminate: false,
+  striped: false,
+  stripedFlow: false,
   label: '',
 });
 const size = useComponentSize(props, ['sm', 'md', 'lg']);
 
+const safeMax = computed(() => Math.max(0, props.max));
+const clampedValue = computed(() => Math.min(safeMax.value, Math.max(0, props.value)));
 const percent = computed(() => {
-  if (props.max <= 0) return 0;
-  return Math.min(100, Math.max(0, (props.value / props.max) * 100));
+  if (safeMax.value <= 0) return 0;
+  return Math.min(100, Math.max(0, (clampedValue.value / safeMax.value) * 100));
 });
+const labelText = computed(() =>
+  props.format ? props.format(percent.value) : `${Math.round(percent.value)}%`,
+);
 </script>
 
 <template>
-  <div class="u-progress" :class="`u-progress--${size}`">
+  <div
+    class="u-progress"
+    :class="[
+      `u-progress--${size}`,
+      {
+        'is-indeterminate': indeterminate,
+        'is-striped': striped,
+        'is-striped-flow': stripedFlow,
+      },
+    ]"
+  >
     <div
       class="u-progress__track"
       role="progressbar"
-      :aria-valuenow="value"
+      :aria-valuenow="indeterminate ? undefined : clampedValue"
       :aria-valuemin="0"
-      :aria-valuemax="max"
+      :aria-valuemax="safeMax"
+      :aria-valuetext="indeterminate ? undefined : labelText"
+      :aria-busy="indeterminate ? 'true' : undefined"
       v-bind="label ? { 'aria-label': label } : {}"
     >
       <div
         class="u-progress__bar"
-        :class="`u-progress__bar--${variant}`"
-        :style="{ width: `${percent}%` }"
+        :class="[
+          `u-progress__bar--${variant}`,
+          {
+            'is-striped': striped,
+            'is-striped-flow': stripedFlow,
+          },
+        ]"
+        :style="indeterminate ? undefined : { width: `${percent}%` }"
       />
     </div>
-    <span v-if="showLabel" class="u-progress__label">{{ Math.round(percent) }}%</span>
+    <span v-if="showLabel" class="u-progress__label">{{ labelText }}</span>
   </div>
 </template>
 
@@ -109,7 +158,9 @@ const percent = computed(() => {
 }
 
 .u-progress__bar {
+  position: relative;
   height: 100%;
+  overflow: hidden;
   border-radius: inherit;
   background: var(--uilo-color-action-primary);
   transition: width var(--uilo-duration-fast) var(--uilo-ease-out);
@@ -127,9 +178,57 @@ const percent = computed(() => {
   background: var(--uilo-color-state-danger);
 }
 
+.u-progress__bar.is-striped::after {
+  --uilo-progress-stripe: repeating-linear-gradient(
+    45deg,
+    rgb(255 255 255 / 25%) 0 25%,
+    transparent 25% 50%
+  );
+
+  position: absolute;
+  inset: 0;
+  background: var(--uilo-progress-stripe);
+  background-size: 1rem 1rem;
+  content: '';
+}
+
+.u-progress__bar.is-striped-flow::after {
+  animation: u-progress-stripes 1s linear infinite;
+}
+
+.u-progress.is-indeterminate .u-progress__bar {
+  width: 35%;
+  animation: u-progress-indeterminate 1.2s var(--uilo-ease-in-out) infinite;
+}
+
 .u-progress__label {
   color: var(--uilo-color-text-secondary);
   font-size: var(--uilo-font-size-12);
   font-variant-numeric: tabular-nums;
+}
+
+@keyframes u-progress-stripes {
+  to {
+    background-position: 1rem 0;
+  }
+}
+
+@keyframes u-progress-indeterminate {
+  from {
+    transform: translateX(-120%);
+  }
+
+  to {
+    transform: translateX(320%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .u-progress__bar,
+  .u-progress__bar.is-striped-flow,
+  .u-progress.is-indeterminate .u-progress__bar {
+    animation: none;
+    transition: none;
+  }
 }
 </style>

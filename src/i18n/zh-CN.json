@@ -1,5 +1,16 @@
 {
   "meta.title": "进度条",
-  "meta.description": "展示任务完成进度。",
+  "meta.description": "展示任务完成进度，支持确定/不确定、条纹与格式化文本。",
+  "props.value": "当前进度。",
+  "props.max": "最大值。",
+  "props.size": "尺寸。",
+  "props.variant": "语义颜色。",
+  "props.showLabel": "是否显示百分比。",
+  "props.format": "百分比文本格式化。",
+  "props.indeterminate": "是否为不确定进度。",
+  "props.striped": "是否显示条纹。",
+  "props.stripedFlow": "条纹是否流动。",
+  "props.label": "可访问名称。",
+  "examples.BasicDemo": "基础用法",
   "examples.FeaturesDemo": "显示数值"
 }
