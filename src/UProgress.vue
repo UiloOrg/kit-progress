@@ -198,7 +198,7 @@ const labelText = computed(() =>
 
 .u-progress.is-indeterminate .u-progress__bar {
   width: 35%;
-  animation: u-progress-indeterminate 1.2s var(--uilo-ease-in-out) infinite;
+  animation: u-progress-indeterminate 1.2s ease-in-out infinite;
 }
 
 .u-progress__label {

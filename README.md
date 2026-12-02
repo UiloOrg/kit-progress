@@ -52,7 +52,7 @@ import { UProgress } from '@uilo/kit-progress';
 <style scoped>
 .example-stack {
   display: grid;
-  gap: var(--uilo-space-5);
+  gap: calc(var(--uilo-space-4) + var(--uilo-space-1));
   max-width: 520px;
 }
 
