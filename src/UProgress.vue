@@ -67,10 +67,10 @@ export interface Props {
 </script>
 
 <script setup lang="ts">
-import { useComponentSize } from '@uilo/kit-config';
+import { useComponentSize, useComponentProps } from '@uilo/kit-config';
 import { computed } from 'vue';
 
-const props = withDefaults(defineProps<Props>(), {
+const rawProps = withDefaults(defineProps<Props>(), {
   value: 0,
   max: 100,
   variant: 'primary',
@@ -80,7 +80,8 @@ const props = withDefaults(defineProps<Props>(), {
   stripedFlow: false,
   label: '',
 });
-const size = useComponentSize(props, ['sm', 'md', 'lg']);
+const props = useComponentProps('UProgress', rawProps);
+const resolvedSize = useComponentSize(props, ['sm', 'md', 'lg'], 'UProgress');
 
 const safeMax = computed(() => Math.max(0, props.max));
 const clampedValue = computed(() => Math.min(safeMax.value, Math.max(0, props.value)));
@@ -97,7 +98,7 @@ const labelText = computed(() =>
   <div
     class="u-progress"
     :class="[
-      `u-progress--${size}`,
+      `u-progress--${resolvedSize}`,
       {
         'is-indeterminate': indeterminate,
         'is-striped': striped,

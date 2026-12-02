@@ -99,7 +99,7 @@ const format = (percent: number): string => (percent === 100 ? 'Done' : `${Math.
 | `indeterminate?` | `boolean`                     | `false`     | Whether the progress is indeterminate. |
 | `striped?`       | `boolean`                     | `false`     | Whether to show stripes.               |
 | `stripedFlow?`   | `boolean`                     | `false`     | Whether stripes animate.               |
-| `label?`         | `string`                      | `—`         | Accessible name.                       |
+| `label?`         | `string`                      | `''`        | Accessible name.                       |
 
 ### Type definitions
 

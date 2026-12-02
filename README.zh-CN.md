@@ -99,7 +99,7 @@ const format = (percent: number): string => (percent === 100 ? '完成' : `${Mat
 | `indeterminate?` | `boolean`                     | `false`     | 是否为不确定进度。 |
 | `striped?`       | `boolean`                     | `false`     | 是否显示条纹。     |
 | `stripedFlow?`   | `boolean`                     | `false`     | 条纹是否流动。     |
-| `label?`         | `string`                      | `—`         | 可访问名称。       |
+| `label?`         | `string`                      | `''`        | 可访问名称。       |
 
 ### 类型定义
 
