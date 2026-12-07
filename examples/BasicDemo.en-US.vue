@@ -23,7 +23,7 @@ import { UProgress } from '@uilo/kit-progress';
 .example-stack {
   display: grid;
   gap: calc(var(--uilo-space-4) + var(--uilo-space-1));
-  max-width: 520px;
+  max-width: calc(520 * var(--uilo-unit));
 }
 
 .demo-item {

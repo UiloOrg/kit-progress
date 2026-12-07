@@ -147,15 +147,15 @@ const labelText = computed(() =>
 }
 
 .u-progress--sm .u-progress__track {
-  height: 4px;
+  height: var(--uilo-size-4);
 }
 
 .u-progress--md .u-progress__track {
-  height: 6px;
+  height: var(--uilo-size-6);
 }
 
 .u-progress--lg .u-progress__track {
-  height: 8px;
+  height: var(--uilo-size-8);
 }
 
 .u-progress__bar {
