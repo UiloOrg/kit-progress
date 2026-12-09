@@ -189,7 +189,7 @@ const labelText = computed(() =>
   position: absolute;
   inset: 0;
   background: var(--uilo-progress-stripe);
-  background-size: 1rem 1rem;
+  background-size: var(--uilo-size-16) var(--uilo-size-16);
   content: '';
 }
 
@@ -210,7 +210,7 @@ const labelText = computed(() =>
 
 @keyframes u-progress-stripes {
   to {
-    background-position: 1rem 0;
+    background-position: var(--uilo-size-16) 0;
   }
 }
 

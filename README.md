@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/uilo-kit-lockup-dark.svg" />
+    <img src="./assets/uilo-kit-lockup.svg" alt="Uilo Kit" width="168" />
+  </picture>
+</p>
+
 # UProgress Progress
 
 English | [简体中文](https://github.com/UiloOrg/kit-progress/blob/main/README.zh-CN.md)
@@ -53,7 +60,7 @@ import { UProgress } from '@uilo/kit-progress';
 .example-stack {
   display: grid;
   gap: calc(var(--uilo-space-4) + var(--uilo-space-1));
-  max-width: 520px;
+  max-width: calc(520 * var(--uilo-unit));
 }
 
 .demo-item {
