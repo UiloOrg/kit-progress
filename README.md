@@ -13,10 +13,10 @@ English | [简体中文](https://github.com/UiloOrg/kit-progress/blob/main/READM
 
 Shows task completion progress with determinate/indeterminate, stripes and formatted text.
 
-- Category：Feedback
-- Since：0.1.0
-- Repository：[UiloOrg/kit-progress](https://github.com/UiloOrg/kit-progress)
-- Documentation：[uilo.dev/components/progress](https://uilo.dev/components/progress)
+- Category: Feedback
+- Since: 0.1.0
+- Repository: [UiloOrg/kit-progress](https://github.com/UiloOrg/kit-progress)
+- Documentation: [uiloorg.github.io/kit/components/progress](https://uiloorg.github.io/kit/components/progress)
 
 ## Install
 
