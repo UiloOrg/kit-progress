@@ -12,7 +12,6 @@
 展示任务完成进度，支持确定/不确定、条纹与格式化文本。
 
 - 分类：反馈
-- 起始版本：0.1.0
 - 仓库：[UiloOrg/kit-progress](https://github.com/UiloOrg/kit-progress)
 - 文档：[uiloorg.github.io/kit/zh-CN/components/progress](https://uiloorg.github.io/kit/zh-CN/components/progress)
 
